@@ -1,0 +1,22 @@
+model:
+  default: sonnet
+  provider: custom:claude-cli
+  base_url: http://127.0.0.1:3333/v1
+  api_mode: chat_completions
+  context_length: 200000
+custom_providers:
+- name: claude-cli
+  base_url: http://127.0.0.1:3333/v1
+  api_key: local
+  api_mode: chat_completions
+  default_model: sonnet
+  models:
+  - claude-code
+  - opus
+  - sonnet
+  - haiku
+  - fable
+  - claude-opus-4-8
+  - claude-sonnet-4-6
+  - claude-haiku-4-5
+  - claude-fable-5
